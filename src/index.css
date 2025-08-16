@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background-color:   #030e18;               
+}
+
+header {                                       
+    height: 90px;
+    background-color: #02070c;
+    padding: 30px 25px;
+}
+
+nav { 
+    display: flex;
+    align-items: center;
+}
+
+.ReactLogo{
+  width: 40px;
+  margin-right: 7px;
+}
+
+.ReactFacts{
+  color: #61DAFB;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+
+main{
+  padding: 60px 30px;
+
+}
+
+main::before{
+  background-image: url(react-half.svg);
+  background-repeat: no-repeat;
+  background-position: right 70%;
+  opacity: 0.05;
+  z-index: -1;
+  content:"";
+  position: absolute;
+  inset: 0;
+}
+
+main > h1{
+  margin: 0;
+  font-size:2.4rem;
+  color: white;
+}
+
+.facts-list{
+  margin-top: 46px;
+  color: white;
+  max-width: 400px;
+
+}
+
+.facts-list > li{
+  padding-block: 20px;
+  line-height: 19px;
+}
+
+.facts-list > li::marker{
+  color: #61DAFB;
+  font-size: 1.5rem;
+}
